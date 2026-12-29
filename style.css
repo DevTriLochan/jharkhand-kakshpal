@@ -208,3 +208,19 @@ footer a:hover{color:var(--gold);text-decoration:underline}
 .cut-stamp small{font-weight:800;font-size:.72rem;text-transform:uppercase}
 .tag-chip{display:inline-block;background:#fff3e0;border:1px solid #ffcc80;color:#8d4e00;font-weight:800;font-size:.78rem;padding:2px 10px;border-radius:99px}
 @media(max-width:640px){.cutting{flex-direction:column}.cut-stamp{width:78px;height:78px}}
+
+/* === PALETTE: Kakshpal navy-amber, squared === */
+:root{--navy:#10243e;--navy2:#1b3a5f;--blue:#b45309;--saffron:#c2410c;--saffron2:#ea580c;--green:#166534;--bg:#f1f0eb;--soft:#f7f3ea;--line:#d8d2c4;--gold:#fbbf24;--radius:6px}
+body{font-family:Georgia,"Noto Serif Devanagari","Segoe UI",serif}
+.site-header{border-bottom:4px solid #c2410c;background:#fffdf7}
+.brand h1{color:#10243e;letter-spacing:.01em}
+.main-nav{background:#10243e}
+.nav-links a{border-bottom-color:transparent;text-transform:none}
+.nav-links a:hover,.nav-links a.active{border-bottom-color:#f59e0b}
+.hero{background:radial-gradient(700px 320px at 85% -60px,rgba(245,158,11,.4),transparent 60%),linear-gradient(120deg,#0a1828,#10243e 55%,#7c2d12)}
+.notice-card .nc-head{background:#c2410c}
+.card,.quick a,.table-box{border-radius:6px}
+.btn{border-radius:6px}
+th{background:#10243e}
+.stats{background:#10243e}
+footer{background:#0a1828}
